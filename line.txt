@@ -1,0 +1,1 @@
+I deployed a self-healing architecture, and it healed itself by deleting the database, the backups, and my confidence in that order.
